@@ -82,6 +82,6 @@ The uploaded project snapshot does not include a standalone regression runner. R
 ## Author
 
 **Wenhan (Hansen) Cao**  
-Electrical Engineering, Georgia Institute of Technology
+Computer Engineering, Georgia Institute of Technology
 
-[GitHub](https://github.com/Hansen-Cao) · [Portfolio](https://hansen-cao-engineering.wcao78.chatgpt.site)
+[GitHub](https://github.com/hansen-cao) · [Portfolio](https://hansen-cao.github.io/)
